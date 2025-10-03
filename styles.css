@@ -1,0 +1,56 @@
+/* Basic Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  padding: 20px;
+}
+
+header {
+  background-color: #004466;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+h1 {
+  font-size: 2em;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+ul.pdf-list {
+  list-style-type: none;
+}
+
+ul.pdf-list li {
+  margin-bottom: 15px;
+}
+
+ul.pdf-list a {
+  text-decoration: none;
+  color: #004466;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+ul.pdf-list a:hover {
+  color: #006699;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 0.9em;
+  color: #777;
+}
